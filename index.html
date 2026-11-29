@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <!-- 必须的 meta 标签 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>灶猴网,探索美食世界</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/favicon.png">
+  <!-- Meta tags -->
+  <meta name="keywords" content="灶猴,美食,灶猴网,美食网,特色小吃,家常菜做法">
+  <meta name="description" content="灶猴网(zaohou.com)是一款分享吃和玩相关的事情的APP，为用户提供美食餐饮相关的信息交流服务。汇聚了菜谱、社区与各类家常与特色菜谱,为用户提供了丰富的烹饪灵感。针对不同人群如孕妇、儿童等提供专业的健康饮食建议。">
+  <!-- Open Graph -->
+  <meta property="og:title" content="灶猴网,探索美食世界">
+  <meta property="og:type" content="WebSite">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://www.zaohou.com/">
+  <meta property="og:image" content="https://apps.qtimg.com/design/85cc8f1bad568842.png">
+  <meta property="og:description" content="灶猴网(zaohou.com)是一款分享吃和玩相关的事情的APP，为用户提供美食餐饮相关的信息交流服务。汇聚了菜谱、社区与各类家常与特色菜谱,为用户提供了丰富的烹饪灵感。针对不同人群如孕妇、儿童等提供专业的健康饮食建议。">
+  <meta property="og:site_name" content="灶猴网">
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link href="https://apps.alyjs.cn/libs/ccec11f83998501d52e15fcc6a24874b.js" rel="stylesheet">
+  <link href="https://apps.bdimg.com/libs/bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://apps.bdimg.com/libs/fontawesome/4.4.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body>
+    <main class="wrap">
+        <div class="content">
+        <section class="hero">
+            <div class="badge">Debian 11 · PHP 7.4 · MySQL 5.7</div>
+            <h1>GitHub 仓库自动创建</h1>
+            <p class="lead">按倒序读取 gh_ask 中待处理记录，通过 GitHub API 创建仓库，成功后自动更新状态。</p>
+        </section>
+
+        <section class="grid">
+            <article class="card">
+                <h2>01 启动脚本</h2>
+                <p>进入目录后赋予执行权限并运行：</p>
+                <pre><code>chmod +x loop_create_repo.sh
+./loop_create_repo.sh</code></pre>
+            </article>
+
+            <article class="card">
+                <h2>02 后台运行</h2>
+                <p>需要长期运行时，可使用 nohup：</p>
+                <pre><code>nohup ./loop_create_repo.sh \
+&gt;&gt; run.log 2&gt;&amp;1 &amp;</code></pre>
+            </article>
+
+            <article class="card">
+                <h2>03 查看日志</h2>
+                <p>运行日志会写入 run.log，可实时查看：</p>
+                <pre><code>tail -f run.log</code></pre>
+            </article>
+        </section>
+
+        <section class="card wide">
+            <h2>运行状态</h2>
+            <div class="status">
+                <div><strong>0</strong><span>创建成功，1 秒后继续</span></div>
+                <div><strong>2</strong><span>API 错误，35 分钟后继续</span></div>
+                <div><strong>3</strong><span>暂无待处理记录，10 秒后继续</span></div>
+                <div><strong>1</strong><span>其他错误，60 秒后继续</span></div>
+            </div>
+        </section>
+        </div>
+
+        <footer class="site-footer">
+            <div class="note">© 2026 微薄利. All Rights Reserved. </div>
+            <div class="beian">
+                <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备2025144109号-24</a>
+                <span class="sep"></span>
+                <a href="http://www.beian.gov.cn/portal/registerSystemInfo" target="_blank" rel="noopener">鲁公网安备37130202372909号</a>
+            </div>
+        </footer>
+    </main>
+  <script src="https://apps.bdimg.com/libs/jquery/2.1.4/jquery.min.js"></script>
+  <script src="https://apps.bdimg.com/libs/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+</body>
+</html>
